@@ -1,5 +1,7 @@
 # Align
 
+**[Launch Live Demo](https://align-project-management.netlify.app/dashboard)**
+
 A responsive, full-stack project management application designed
 to bring projects, tasks, and teams together in one workspace.
 
