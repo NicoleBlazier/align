@@ -1,0 +1,151 @@
+.my-task-groups {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.my-task-group {
+  padding: 20px;
+}
+
+.my-task-group-heading {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: 8px;
+}
+
+.my-task-group-heading h3 {
+  font-size: var(--font-size-body);
+}
+
+.my-task-group-heading > span {
+  font-size: var(--font-size-sm);
+}
+
+.my-task-row {
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr) 112px 80px 88px;
+  align-items: center;
+  gap: 12px;
+  min-height: 64px;
+  padding: 8px 0;
+}
+
+.my-task-row + .my-task-row {
+  border-top: var(--border-default);
+}
+
+.my-task-check {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-input);
+  background: transparent;
+  color: var(--color-muted);
+}
+
+.my-task-check:hover {
+  background: var(--color-raised);
+  color: var(--color-lavender);
+}
+
+.my-task-check.is-completed {
+  color: var(--color-success);
+}
+
+.my-task-title {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  min-width: 0;
+  padding: 0;
+  text-align: left;
+  background: transparent;
+  border: 0;
+  overflow-wrap: anywhere;
+}
+
+.my-task-title > span:first-child {
+  font-weight: var(--font-weight-medium);
+}
+
+.my-task-title:hover > span:first-child {
+  color: var(--color-lavender);
+}
+
+.my-task-title > span:last-child,
+.my-task-date {
+  font-size: var(--font-size-sm);
+}
+
+.my-task-date {
+  text-align: right;
+}
+
+.my-task-empty {
+  padding: 12px 0 4px;
+}
+
+.my-task-project-picker {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.my-task-project-picker h3 {
+  flex: 1 1 100%;
+}
+
+@media (max-width: 767px) {
+  .my-task-group {
+    padding: 16px;
+  }
+
+  .my-task-row {
+    grid-template-columns: 36px minmax(0, 1fr) 76px;
+    gap: 8px;
+  }
+
+  .my-task-status {
+    grid-column: 2;
+  }
+
+  .my-task-priority {
+    display: none;
+  }
+
+  .my-task-date {
+    grid-column: 3;
+    grid-row: 1;
+  }
+
+  .my-task-check {
+    width: 44px;
+    height: 44px;
+  }
+}
+
+.my-task-group {
+  padding: 16px 20px;
+}
+
+.my-task-row {
+  min-height: 52px;
+  padding: 6px 0;
+}
+
+.my-task-empty {
+  padding: 8px 0 4px;
+}
+
+@media (max-width: 767px) {
+  .my-task-group {
+    padding: 12px 16px;
+  }
+}

@@ -1,0 +1,58 @@
+.auth-screen {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-6);
+  padding: var(--page-padding);
+  text-align: center;
+}
+
+.auth-spinner {
+  color: var(--color-lavender);
+  animation: auth-spin 1s linear infinite;
+}
+
+.auth-retry-button {
+  min-height: var(--button-height);
+  padding: 12px 24px;
+  background: var(--color-primary);
+  border: 0;
+  border-radius: var(--radius-pill);
+}
+
+.auth-retry-button:hover {
+  background: var(--color-primary-hover);
+}
+
+@keyframes auth-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.auth-verification {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  width: min(320px, calc(100vw - 40px));
+  margin: 12px auto;
+}
+
+.auth-verification > div {
+  width: 100%;
+}
+
+.auth-verification-note {
+  max-width: 360px;
+  padding: 0 16px;
+  text-align: center;
+  line-height: 1.6;
+  font-size: var(--font-size-sm);
+}
+
+.auth-verification .text-error {
+  text-align: center;
+}

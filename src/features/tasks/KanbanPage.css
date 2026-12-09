@@ -1,0 +1,240 @@
+.kanban-scroll {
+  min-width: 0;
+  overflow-x: auto;
+  padding-bottom: 16px;
+  overscroll-behavior-x: contain;
+}
+
+.kanban-board {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(274px, 1fr));
+  align-items: start;
+  gap: var(--kanban-column-gap);
+  min-width: 1144px;
+}
+
+.kanban-column {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 220px;
+  gap: var(--kanban-card-gap);
+  border-radius: var(--radius-card);
+}
+
+.kanban-column.is-over {
+  background: var(--color-raised);
+}
+
+.kanban-column-heading {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 32px;
+  padding: 0 4px;
+}
+
+.kanban-column-heading h3 {
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-medium);
+}
+
+.kanban-status-dot {
+  width: 7px;
+  height: 7px;
+  flex-shrink: 0;
+  border-radius: 50%;
+}
+
+.kanban-count {
+  display: grid;
+  place-items: center;
+  min-width: 24px;
+  height: 24px;
+  margin-left: auto;
+  padding: 0 6px;
+  border-radius: var(--radius-pill);
+  background: var(--color-raised);
+  color: var(--color-muted);
+  font-size: var(--font-size-sm);
+}
+
+.kanban-column-cards {
+  display: flex;
+  flex-direction: column;
+  gap: var(--kanban-card-gap);
+  min-height: 70px;
+}
+
+.kanban-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  min-height: 153px;
+  padding: 12px;
+  background: var(--color-surface);
+  border: var(--border-default);
+  border-radius: var(--radius-card);
+}
+
+.kanban-card:hover {
+  border-color: var(--color-muted);
+}
+
+.kanban-card.is-dragging {
+  opacity: 0.35;
+}
+
+.kanban-card-top {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: var(--font-size-sm);
+}
+
+.kanban-drag-handle {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  margin-left: auto;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-radius: 6px;
+  color: var(--color-muted);
+  cursor: grab;
+  touch-action: none;
+}
+
+.kanban-drag-handle:active {
+  cursor: grabbing;
+}
+
+.kanban-drag-handle:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.kanban-card-title {
+  padding: 0;
+  text-align: left;
+  background: transparent;
+  border: 0;
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-medium);
+  overflow-wrap: anywhere;
+}
+
+.kanban-card-title:hover {
+  color: var(--color-lavender);
+}
+
+.kanban-labels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+}
+
+.kanban-label {
+  padding: 3px 7px;
+  background: var(--color-raised);
+  border-radius: var(--radius-chip);
+  font-size: var(--font-size-sm);
+}
+
+.kanban-card-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  font-size: var(--font-size-sm);
+}
+
+.kanban-subtasks {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.kanban-assignee {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-top: auto;
+  font-size: var(--font-size-sm);
+}
+
+.kanban-add-task {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 40px;
+  width: 100%;
+  padding: 10px 12px;
+  color: var(--color-muted);
+  background: transparent;
+  border: var(--border-default);
+  border-radius: var(--radius-input);
+  text-align: left;
+  font-size: var(--font-size-base);
+}
+
+.kanban-add-task:hover {
+  background: var(--color-raised);
+  color: var(--color-text);
+}
+
+.kanban-empty {
+  display: grid;
+  place-items: center;
+  min-height: 100px;
+  padding: 12px;
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-card);
+  color: var(--color-muted);
+  font-size: var(--font-size-base);
+}
+
+.kanban-overlay {
+  min-height: 100px;
+  border-color: var(--color-lavender);
+  background: var(--color-surface);
+  cursor: grabbing;
+}
+
+.kanban-notice {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  padding: 12px 16px;
+  border: var(--border-default);
+  border-radius: var(--radius-input);
+  background: var(--color-surface);
+  color: var(--color-muted);
+}
+
+.kanban-notice button {
+  padding: 4px 0;
+  background: transparent;
+  color: var(--color-lavender);
+  border: 0;
+}
+
+@media (max-width: 767px) {
+  .kanban-board {
+    grid-template-columns: repeat(4, 260px);
+    min-width: 1088px;
+  }
+
+  .kanban-drag-handle {
+    width: 44px;
+    height: 44px;
+  }
+
+  .kanban-add-task {
+    min-height: 44px;
+  }
+}

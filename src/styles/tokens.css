@@ -1,0 +1,163 @@
+:root {
+  /* Base colors */
+  --color-canvas: #1d1725;
+  --color-sidebar: #211a2b;
+  --color-surface: #2b2038;
+  --color-raised: #33283f;
+  --color-border: #51435f;
+  --color-text: #f6f5f0;
+  --color-muted: #bdb2c9;
+  --color-accent: #7046b8;
+  --color-lavender: #c7a9f1;
+  --color-green: #a9d5b4;
+  --color-red: #f0a6aa;
+  --color-amber: #e7c38f;
+
+  /* Semantic colors */
+  --color-background: var(--color-canvas);
+  --color-header: var(--color-canvas);
+  --color-card: var(--color-surface);
+  --color-input: var(--color-surface);
+  --color-primary: var(--color-accent);
+  --color-primary-hover: var(--color-raised);
+  --color-focus: var(--color-lavender);
+  --color-link: var(--color-lavender);
+  --color-success: var(--color-green);
+  --color-error: var(--color-red);
+  --color-warning: var(--color-amber);
+  --color-info: var(--color-lavender);
+  --color-overlay: rgba(29, 23, 37, 0.75);
+
+  /* Workflow status */
+  --color-status-todo: var(--color-muted);
+  --color-status-in-progress: var(--color-lavender);
+  --color-status-in-review: var(--color-amber);
+  --color-status-done: var(--color-green);
+
+  /* Task priorities */
+  --color-priority-low: var(--color-muted);
+  --color-priority-medium: var(--color-muted);
+  --color-priority-high: var(--color-red);
+  --color-priority-urgent: var(--color-red);
+
+  /* Project health */
+  --color-health-on-track: var(--color-green);
+  --color-health-at-risk: var(--color-red);
+
+  /* Progress and workload */
+  --color-progress-track: var(--color-border);
+  --color-progress-fill: var(--color-lavender);
+  --color-workload-high: var(--color-amber);
+
+  /* Typography */
+  --font-family: 'Inter', sans-serif;
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+
+  --font-size-2xs: 9px;
+  --font-size-xs: 10px;
+  --font-size-sm: 11px;
+  --font-size-base: 12px;
+  --font-size-body: 13px;
+  --font-size-md: 14px;
+  --font-size-lg: 15px;
+  --font-size-xl: 20px;
+  --font-size-2xl: 22px;
+  --font-size-3xl: 24px;
+  --font-size-4xl: 26px;
+  --font-size-5xl: 30px;
+  --font-size-display: 44px;
+
+  --line-height-2xs: 13px;
+  --line-height-xs: 15px;
+  --line-height-sm: 16px;
+  --line-height-base: 17px;
+  --line-height-body: 19px;
+  --line-height-md: 20px;
+  --line-height-lg: 22px;
+  --line-height-xl: 29px;
+  --line-height-2xl: 32px;
+  --line-height-3xl: 35px;
+  --line-height-4xl: 38px;
+  --line-height-5xl: 44px;
+  --line-height-display: 64px;
+
+  /* Spacing */
+  --space-0: 0;
+  --space-1: 4px;
+  --space-2: 6px;
+  --space-3: 8px;
+  --space-4: 10px;
+  --space-5: 12px;
+  --space-6: 16px;
+  --space-7: 20px;
+  --space-8: 24px;
+  --space-9: 32px;
+  --space-10: 40px;
+
+  /* Border radii */
+  --radius-none: 0;
+  --radius-progress: 3px;
+  --radius-checkbox: 4px;
+  --radius-tag: 5px;
+  --radius-chip: 6px;
+  --radius-input: 8px;
+  --radius-brand: 10px;
+  --radius-card: 12px;
+  --radius-dialog: 16px;
+  --radius-pill: 999px;
+  --radius-circle: 50%;
+
+  /* Borders and effects */
+  --border-width: 1px;
+  --border-default: 1px solid var(--color-border);
+  --focus-ring: 2px solid var(--color-focus);
+  --shadow-none: none;
+
+  /* Layout dimensions */
+  --sidebar-width: 232px;
+  --sidebar-collapsed-width: 72px;
+  --header-height: 72px;
+  --page-padding: 32px;
+  --section-gap: 24px;
+  --card-padding: 24px;
+
+  /* Component dimensions */
+  --button-height: 44px;
+  --button-secondary-height: 46px;
+  --input-height: 48px;
+  --search-height: 44px;
+  --global-search-height: 40px;
+  --navigation-height: 44px;
+  --badge-height: 27px;
+  --kanban-column-width: 274px;
+  --kanban-column-gap: 16px;
+  --kanban-card-gap: 12px;
+  --drawer-width: 576px;
+  --drawer-tablet-width: 640px;
+  --dialog-width: 600px;
+  --dialog-confirm-width: 480px;
+  --filter-popover-width: 360px;
+  --table-header-height: 44px;
+  --task-row-height: 48px;
+  --team-row-height: 68px;
+  --progress-height: 6px;
+
+  /* Responsive reference values */
+  --breakpoint-mobile: 768px;
+  --breakpoint-tablet: 1200px;
+
+  /* Motion */
+  --transition-fast: 150ms ease;
+  --transition-normal: 200ms ease;
+
+  /* Layering */
+  --z-header: 20;
+  --z-sidebar: 30;
+  --z-dropdown: 50;
+  --z-overlay: 100;
+  --z-dialog: 110;
+  --z-toast: 200;
+}

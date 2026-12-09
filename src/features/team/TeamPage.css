@@ -1,0 +1,145 @@
+.team-table-panel {
+  min-width: 0;
+  overflow: hidden;
+  background: var(--color-surface);
+  border: var(--border-default);
+  border-radius: var(--radius-card);
+}
+
+.team-table-scroll {
+  overflow-x: auto;
+}
+
+.team-table {
+  width: 100%;
+  text-align: left;
+  font-size: var(--font-size-base);
+}
+
+.team-table th {
+  height: var(--table-header-height);
+  padding: 10px 20px;
+  color: var(--color-muted);
+  background: var(--color-raised);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-regular);
+  white-space: nowrap;
+}
+
+.team-table td {
+  height: var(--team-row-height);
+  padding: 12px 20px;
+  border-bottom: var(--border-default);
+}
+
+.team-table tbody tr:hover {
+  background: var(--color-raised);
+}
+
+.team-member {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  white-space: nowrap;
+}
+
+.team-member p {
+  font-weight: var(--font-weight-medium);
+}
+
+.team-member span.text-muted {
+  font-size: var(--font-size-sm);
+}
+
+.team-project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.team-project-tag {
+  padding: 4px 6px;
+  color: var(--color-lavender);
+  background: var(--color-raised);
+  border-radius: var(--radius-tag);
+  font-size: var(--font-size-xs);
+}
+
+.team-project-tag:hover {
+  color: var(--color-text);
+  text-decoration: underline;
+}
+
+.team-workload {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 128px;
+  max-width: 180px;
+}
+
+.team-workload > span {
+  font-size: var(--font-size-xs);
+  white-space: nowrap;
+}
+
+.team-workload .ui-progress {
+  height: 5px;
+}
+
+.team-view-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--color-lavender);
+  font-size: var(--font-size-sm);
+  white-space: nowrap;
+}
+
+.team-view-link:hover {
+  text-decoration: underline;
+}
+
+.team-table-footer {
+  padding: 14px 20px;
+  color: var(--color-muted);
+  font-size: var(--font-size-sm);
+}
+
+.team-capacity-note {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.team-capacity-note strong {
+  font-weight: var(--font-weight-medium);
+}
+
+@media (max-width: 1199px) {
+  .team-project-column {
+    display: none;
+  }
+
+  .team-table td,
+  .team-table th {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+}
+
+@media (max-width: 767px) {
+  .team-table {
+    min-width: 680px;
+  }
+
+  .team-table-footer {
+    padding: 12px 16px;
+  }
+
+  .team-capacity-note {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

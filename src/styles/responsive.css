@@ -1,0 +1,134 @@
+/* Shared responsive safeguards */
+
+.app-content,
+.projects-page,
+.dashboard,
+.dashboard-panel,
+.overview-panel,
+.projects-grid,
+.overview-grid {
+  min-width: 0;
+}
+
+.ui-page-heading > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.project-card-title,
+.project-card-footer {
+  overflow-wrap: anywhere;
+}
+
+.task-table-scroll,
+.team-table-scroll,
+.kanban-scroll {
+  max-width: 100%;
+  overscroll-behavior-x: contain;
+}
+
+@media (max-width: 767px) {
+  .app-header {
+    gap: 8px;
+  }
+
+  .header-actions {
+    min-width: 0;
+    gap: 8px;
+  }
+
+  .global-search {
+    width: min(190px, 45vw);
+  }
+
+  .projects-toolbar {
+    align-items: stretch;
+    gap: 8px;
+  }
+
+  .project-search {
+    flex-basis: 100%;
+  }
+
+  .project-filter {
+    flex: 1 1 130px;
+    min-width: 0;
+  }
+
+  .ui-page-heading {
+    gap: 12px;
+  }
+
+  .ui-page-heading h1 {
+    font-size: 26px;
+    line-height: 34px;
+  }
+
+  .ui-page-heading .ui-button {
+    min-height: 44px;
+    padding: 10px 16px;
+  }
+
+  .ui-metric__description {
+    overflow-wrap: anywhere;
+  }
+
+  .dashboard-workload-heading {
+    flex-wrap: wrap;
+  }
+
+  .my-task-check {
+    width: 36px;
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .my-task-title {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .my-task-status {
+    grid-column: 2;
+    grid-row: 2;
+  }
+
+  .my-task-date {
+    grid-column: 3;
+    grid-row: 1;
+  }
+
+  .project-tabs a {
+    min-width: 0;
+    flex: 1;
+    padding: 0 10px;
+  }
+
+  .project-dialog,
+  .ui-confirm-dialog,
+  .task-editor:not(.task-editor--drawer) {
+    max-height: calc(100dvh - 24px);
+  }
+}
+
+@media (max-width: 359px) {
+  .app-content {
+    padding: 16px 12px;
+  }
+
+  .dashboard-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dashboard-metrics .ui-metric {
+    padding: 12px;
+  }
+
+  .ui-metric__value {
+    font-size: 24px;
+  }
+
+  .task-editor-footer .ui-button {
+    padding: 10px 14px;
+  }
+}

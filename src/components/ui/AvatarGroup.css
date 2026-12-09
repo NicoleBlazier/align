@@ -1,0 +1,29 @@
+.avatar-group {
+  display: flex;
+  align-items: center;
+  padding-left: 2px;
+}
+
+.avatar-group .ui-avatar,
+.avatar-group-count {
+  border: 2px solid var(--color-surface);
+}
+
+.avatar-group .ui-avatar + .ui-avatar,
+.avatar-group-count {
+  margin-left: -8px;
+}
+
+.avatar-group-count {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  background: var(--color-raised);
+  color: var(--color-muted);
+  border-radius: 50%;
+  font-size: var(--font-size-xs);
+}
+
+.avatar-group > .text-muted {
+  font-size: var(--font-size-xs);
+}
